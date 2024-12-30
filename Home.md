@@ -27,7 +27,7 @@ local newEntity = ents.Create("weapon_ak47")
 
 **These are "install to working", doesn't need extra code or function calls!**
 
-### Grenade Trails
+## Grenade Trails
 
 When player throw a grenade, there will be a trail following the grenade projectile.
 
@@ -59,7 +59,7 @@ By overriding bulit-in `print()` function, now using `print("Hello World!")` wil
 
 `printf("Hello %s!", "World")` is also available.
 
-### Other Changes
+## Other Changes
 
 Block the chat message ("say" and "say_team" commands) that will send to the other players. They are useless for normal players, but useful for programmer.
 
