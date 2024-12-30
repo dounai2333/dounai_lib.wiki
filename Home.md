@@ -23,7 +23,9 @@ local entities = ents.GetAll()
 local newEntity = ents.Create("weapon_ak47")
 ```
 
-## New stuff provided in default
+# New stuff provided in default
+
+**These are "install to working", doesn't need extra code or function calls!**
 
 ### Grenade Trails
 
@@ -33,10 +35,32 @@ By default, the he grenade come with red color, and the flashbang is white, smok
 
 This feature can be disabled by a global switch: `dounai_lib.feature.GrenadeTrails.enable = false`.
 
-### General Changes
+## Non-Networked Entities
 
-1. `EventManager:RegisterTimer()` delay parameter now support decimal point, you can now use 0.5 or 2.9 seconds as delay without issue. Only 1 timer can be triggered per tick is fixed.
-2. The "grenade_bounce" event will no longer use "userid" as argument, instead, it has been replaced to "pointer", which is the pointer address of the grenade projectile itself, by giving the pointer to `dounai_lib.c.GetEntityIndexByPointer()`, you can get the entity index without unnecessary code. As a additional changes, "x" "y" "z" arguments has been restored, they are the origin of the entity.
-3. Override bulit-in `print()` function, now using `print("Hello World!")` will print the message to your console. `printf("Hello %s!", "World")` is also available.
-4. Block the chat message ("say" and "say_team" commands) that will send to the other players. They are useless for normal players, but useful for programmer.
-5. Game events can now be created and fired even there is no listener attach to it, this is mainly for debugging (net_showevents 2).
+Come in handy server-side only entities (CServerOnlyEntity: "env_fade", "filter_activator_team" and "math_counter" etc) support, now you can get them normally by using `Entity(index)` or original `GetEntityByIndex(index)`, with all entity APIs working!
+
+## EventManager:RegisterTimer
+
+The delay parameter now support using decimal point, you can use 0.5 or 2.9 seconds as delay without issue.
+
+Only 1 timer can be triggered in single tick is also fixed.
+
+## grenade_bounce
+
+The event will no longer use "userid" as argument, instead, it has been replaced to "pointer", which is the pointer address of the grenade projectile itself.
+
+By giving the pointer to `dounai_lib.c.GetEntityIndexByPointer()`, you can get the entity index without unnecessary code.
+
+As a additional changes, "x" "y" "z" arguments has been restored, they are the origin of the entity.
+
+## print
+
+By overriding bulit-in `print()` function, now using `print("Hello World!")` will print the message directly to your console.
+
+`printf("Hello %s!", "World")` is also available.
+
+### Other Changes
+
+Block the chat message ("say" and "say_team" commands) that will send to the other players. They are useless for normal players, but useful for programmer.
+
+Game events can now be created and fired even there is no listener attach to it, this is mainly for debugging (net_showevents 2).
