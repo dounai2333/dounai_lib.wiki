@@ -377,10 +377,8 @@ Executing this function will apply several patches to different features to make
 4. Add "FCVAR_NOTIFY" flag to "mp_restartgame" command, so the "server_cvar" event can detect it.
 
 When `overrideSmokeGrenade` is `true`:
-
-Override the "smokegrenade_projectile" detonate sound ("BaseSmokeEffect.Sound" to "IncGrenade.Explode").
-
-Override the "smokegrenade_projectile" model name ("w_smokegrenade_thrown.mdl" to "w_incendary_grenade_thrown.mdl").
+1. Override the "smokegrenade_projectile" detonate sound ("BaseSmokeEffect.Sound" to "IncGrenade.Explode").
+2. Override the "smokegrenade_projectile" model name ("w_smokegrenade_thrown.mdl" to "w_incendary_grenade_thrown.mdl").
 
 `overrideSmokeGrenade: bool`
 
