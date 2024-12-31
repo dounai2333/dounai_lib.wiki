@@ -1,7 +1,3 @@
-# Home
-
-This is the wiki page of dounai_lib! This is where you can check, or learn anything about dounai_lib!
-
 # Introduction
 
 The usage of dounai_lib is not like other third-party libs, after `require("dounai-lib")`, it will only return `true`.
