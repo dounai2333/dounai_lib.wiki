@@ -164,7 +164,7 @@ entity:GetGroundEntity()
 
 Returns the object the entity is standing on.
 
-Return: `entity`
+Return: `entity` or `nil`
 
 ## GetKeyValue
 ```Lua
@@ -233,7 +233,7 @@ entity:GetOwner()
 
 Returns the owner entity of this entity.
 
-Return: `entity`
+Return: `entity` or `nil`
 
 ## GetParent
 ```Lua
@@ -242,7 +242,7 @@ entity:GetParent()
 
 Returns the parent entity of this entity.
 
-Return: `entity`
+Return: `entity` or `nil`
 
 ## GetPhysicsObject
 ```Lua
@@ -681,6 +681,6 @@ Write the networked variable of entity to given value. `ispointer` is only for s
 
 `address: number`. Example: `0xF4`
 
-`value: any`.
+`value: any`
 
 `ispointer: bool`
