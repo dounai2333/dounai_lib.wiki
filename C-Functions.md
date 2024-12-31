@@ -27,11 +27,12 @@ Return: `true` or `false`
 ## Msg
 ```Lua
 dounai_lib.c.Msg(message, ...)
+
+-- Wrapper
+Msg(message, ...)
 ```
 
 Print a message to console.
-
-Wrapper: `Msg()`
 
 `message: string`
 
@@ -47,11 +48,13 @@ Print a warning message to console.
 ## ColorMsg
 ```Lua
 dounai_lib.c.ColorMsg(color, message, ...)
+
+-- Wrapper
+MsgC(color, message, ...)
+print(...)
 ```
 
 Print a colored message to console.
-
-Wrapper: `MsgC(color, message, ...)` and `print(...)`
 
 `color: string, Color or number`. Example: `red`, `Color(255, 0, 0)` or `-16776961`
 
@@ -99,9 +102,11 @@ Return: `true` or `false`
 dounai_lib.c.IsPlayerFast(pointer)
 ```
 
-Check if the entity pointer address is a player.
+Internal function, used to check if the entity pointer address is a player.
 
 **BUG**: You must always give this function a valid pointer or the game will crashes because invalid pointer.
+
+_In the most time you won't need this, we already taking care of._
 
 Return: `true` or `false`
 
@@ -141,24 +146,26 @@ Return: `entity` or `nil`
 ## ActivateEntity
 ```Lua
 dounai_lib.c.ActivateEntity(entity)
+
+-- Wrapper
+entity:Activate()
 ```
 
 Activate the entity. In internal, this call `Activate()` of the entity.
-
-Wrapper: `entity:Activate()`
 
 `entity: entity`
 
 ## GetKeyValue
 ```Lua
 dounai_lib.c.GetKeyValue(entity, key, isstring)
+
+-- Wrapper
+entity:GetKeyValue(key, isstring)
 ```
 
 Get the key's value.
 
 **BUG**: If `isstring` is set to `true`, but the value isn't a string, game will crash.
-
-Wrapper: `entity:GetKeyValue(key, isstring)`
 
 Return: `string`
 
@@ -171,11 +178,12 @@ Return: `string`
 ## SetKeyValue
 ```Lua
 dounai_lib.c.SetKeyValue(entity, key, value)
+
+-- Wrapper
+entity:SetKeyValue(key, value)
 ```
 
 Set the key's value.
-
-Wrapper: `entity:SetKeyValue(key, value)`
 
 `entity: entity`
 
@@ -385,13 +393,14 @@ When `overrideSmokeGrenade` is `true`:
 ## GetListenServerHostOid
 ```Lua
 dounai_lib.c.GetListenServerHostOid()
+
+-- Wrapper
+player:IsListenServerHost()
 ```
 
 Internal function, used to get the listenserver host's server UserID.
 
 _In the most time you won't need this, we already taking care of._
-
-Wrapper: `player:IsListenServerHost()`
 
 Return: `number`
 
@@ -407,13 +416,14 @@ Return: `number`
 ## GetEntityPointer
 ```Lua
 dounai_lib.c.GetEntityPointer(index)
+
+-- Wrapper
+entity:GetPointer()
 ```
 
 Internal function, used to get the pointer address of entity.
 
 _In the most time you won't need this, we already taking care of._
-
-Wrapper: `entity:GetPointer()`
 
 Return: `number`
 
@@ -435,13 +445,14 @@ Return: `number`
 ## GetPlayerResourcePointer
 ```Lua
 dounai_lib.c.GetPlayerResourcePointer()
+
+-- Wrapper
+player:GetResourcePointer()
 ```
 
 Internal function, used to get the player statistics (scoreboard) pointer.
 
 _In the most time you won't need this, we already taking care of._
-
-Wrapper: `player:GetResourcePointer()`
 
 Return: `number`
 
