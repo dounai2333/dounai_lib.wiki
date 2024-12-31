@@ -1,6 +1,6 @@
 # Introduction
 
-Here is every enum that dounai_lib added or used, they are already set to global variables and you can use them without issue.
+Here is every enums that dounai_lib added or used, they are already set to global variables and you can use them without issue.
 
 ## Enums
 ```Lua
