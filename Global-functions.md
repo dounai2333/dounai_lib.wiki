@@ -1,4 +1,4 @@
-# Global functions
+# Introduction
 
 dounai_lib provide some global functions that was easy to understand and having much less characters, without having to refer `dounai_lib` variable:
 
