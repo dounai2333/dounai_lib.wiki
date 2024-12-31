@@ -1,4 +1,4 @@
-# C Functions
+# Introduction
 
 dounai_lib has it's own C functions, they are meant to deal with the problems that Lua is just can't be done.
 
