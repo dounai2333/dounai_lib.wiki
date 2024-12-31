@@ -1,3 +1,7 @@
+# Note
+
+I'm still working on the document, so if something is missing: wait, or just ask me on the Discord!
+
 # Introduction
 
 The usage of dounai_lib is not like other third-party libs, after `require("dounai-lib")`, it will only return `true`.
