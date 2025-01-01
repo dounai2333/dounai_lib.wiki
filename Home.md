@@ -4,6 +4,14 @@ I'm still working on the document, so if something is missing: wait, or just ask
 
 # Introduction
 
+After you have done the setup, when goes into the game, you should see this message:
+
+![1](https://github.com/user-attachments/assets/3192c6ff-471a-46ca-90a0-63b326d3437e)
+
+That means dounai_lib is successfully loaded and working, if there is nothing, you should check your console, looking for the error message.
+
+## Usage
+
 The usage of dounai_lib is not like other third-party libs, after `require("dounai-lib")`, it will only return `true`.
 
 Instead, a global `dounai_lib` variable is set, with everything in it, when calling a function from dounai_lib, you should use it like this:
