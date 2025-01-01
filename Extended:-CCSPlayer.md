@@ -360,7 +360,9 @@ Return: `angle`
 player:GetWalkSpeedScale()
 ```
 
-Returns the player's normal walking speed multiplier.
+Returns the player's walking speed multiplier.
+
+This only affect if player is pressing shift key, i.e. slow walking.
 
 Return: `number`
 
@@ -507,3 +509,242 @@ player:Ping()
 Returns the player's ping to server.
 
 Return: `number`
+
+## PrintMessage
+```Lua
+player:PrintMessage(printtype, message)
+```
+
+Displays a message either in their chat, console, or on the screen.
+
+`printtype: number`
+
+`message: string`
+
+## ReadResource
+```Lua
+player:ReadResource(type, address, ispointer)
+```
+
+Read the player statistics from player resource (scoreboard). `ispointer` is only for string variables.
+
+Return: `any`
+
+`type: string`. Example: `int`, `float` or `vector`
+
+`address: number`. Example: `0x358`
+
+`ispointer: bool`
+
+## RemoveUserFlags
+```Lua
+player:RemoveUserFlags(userflag)
+```
+
+Removes specified cso2 user flag(s) from the entity.
+
+`userflag: number`
+
+## SelectWeapon
+```Lua
+player:SelectWeapon(class)
+```
+
+Sets the active weapon of the player by its class name.
+
+`class: string`
+
+## SetArmor
+```Lua
+player:SetArmor(armor, helmet)
+```
+
+Sets the player armor to the argument, and if helmet is present.
+
+`armor: number`
+
+`helmet: bool`
+
+## SetAssists
+```Lua
+player:SetAssists(assist)
+```
+
+Sets a player's assists.
+
+`assist: number`
+
+## SetDeaths
+```Lua
+player:SetDeaths(death)
+```
+
+Sets a player's death count.
+
+`death: number`
+
+## SetDuckLoseSpeed
+```Lua
+player:SetDuckLoseSpeed(lose)
+```
+
+Sets if player should have a slower speed when crouching.
+
+`lose: bool`
+
+## SetEyeAngles
+```Lua
+player:SetEyeAngles(angle)
+```
+
+Sets the local angle of the player's view.
+
+`angle: angle`
+
+## SetFrags
+```Lua
+player:SetFrags(frag)
+```
+
+Sets a player's frags (kills).
+
+`frag: number`
+
+## SetJumpPower
+```Lua
+player:SetJumpPower(power)
+```
+
+Sets the jump power, eg. the velocity that will be applied to the player when they jump.
+
+`power: number`
+
+## SetMaxSpeed
+```Lua
+player:SetMaxSpeed(speed)
+```
+
+Sets the maximum speed which the player can move at.
+
+`speed: number`
+
+## SetObserverMode
+```Lua
+player:SetObserverMode(mode)
+```
+
+Sets the players observer mode.
+
+`mode: number`
+
+## SetProgressBar
+```Lua
+player:SetProgressBar(duration)
+```
+
+Runs a progress bar on player, the progress bar will show on player's screen.
+
+`duration: number`
+
+## SetStamina
+```Lua
+player:SetStamina(stamina)
+```
+
+Sets the players stamina.
+
+`stamina: number`
+
+## SetStepSize
+```Lua
+player:SetStepSize(size)
+```
+
+Sets the maximum height a player can step onto without jumping.
+
+`size: number`
+
+## SetUserFlags
+```Lua
+player:SetUserFlags(userflag)
+```
+
+Sets cso2 user flag(s) for the player. This overrides any other flags the player might have had. Use `player:AddUserFlags()` for adding flags.
+
+`userflag: number`
+
+## SetVelocity
+```Lua
+player:SetVelocity(velocity)
+```
+
+Adds the velocity to player's base velocity.
+
+`velocity: vector`
+
+## SetViewPunchAngles
+```Lua
+player:SetViewPunchAngles(angle)
+```
+
+Sets client's view punch angle, but not the velocity.
+
+`angle: angle`
+
+## SetWalkSpeedScale
+```Lua
+player:SetWalkSpeedScale(scale)
+```
+
+Sets the player's walking speed multiplier.
+
+This only affect if player is pressing shift key, i.e. slow walking.
+
+`scale: number`
+
+## ShouldBleed
+```Lua
+player:ShouldBleed(bleed)
+```
+
+Sets if player should bleed when being hit.
+
+`bleed: bool`
+
+## StripWeapon
+```Lua
+player:StripWeapon(class)
+```
+
+Removes the specified weapon class from a certain player.
+
+`class: string`
+
+## StripWeapons
+```Lua
+player:StripWeapons()
+```
+
+Removes all weapons from a certain player.
+
+## UserID
+```Lua
+player:UserID()
+```
+
+Returns the player's ID. You can use `Player()` to get the player by their ID.
+
+## WriteResource
+```Lua
+player:WriteResource(type, address, value, ispointer)
+```
+
+Write the player statistics from player resource (scoreboard) to given value. `ispointer` is only for string variables.
+
+`type: string`. Example: `int`, `float` or `vector`
+
+`address: number`. Example: `0x358`
+
+`value: any`
+
+`ispointer: bool`
