@@ -27,7 +27,7 @@ COLLISION_GROUP_NPC_ACTOR = 18
 COLLISION_GROUP_NPC_SCRIPTED = 19
 COLLISION_GROUP_WORLD = 20
 
--- Used by entity:GetUserFlags() and entity:SetUserFlags()
+-- Used by player:AddUserFlags(), player:RemoveUserFlags(), player:GetUserFlags() and player:SetUserFlags()
 CSO2_FLAG_NONE = 0
 CSO2_FLAG_ALWAYS_BUYZONE = 1
 CSO2_FLAG_NONE_BUY = 2
@@ -58,7 +58,7 @@ CSO2_FLAG_ACTIVE_SOUND_MIXER = 268435456
 CSO2_FLAG_ENABLE_PICKUP = 1073741824
 CSO2_FLAG_ICE = 2147483648
 
--- Used by entity:AddEffects(), entity:RemoveEffects and entity:IsEffectActive()
+-- Used by entity:AddEffects(), entity:RemoveEffects() and entity:IsEffectActive()
 EF_NONE = 0
 EF_BONEMERGE = 1
 EF_BRIGHTLIGHT = 2
