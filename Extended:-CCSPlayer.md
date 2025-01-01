@@ -50,7 +50,7 @@ Adds the provided amount to the player's frag/kill count.
 player:AddUserFlags(userflag)
 ```
 
-Adds cso2 user flags to the entity.
+Adds cso2 user flags to the player.
 
 `userflag: number`
 
@@ -218,7 +218,7 @@ player:GetEntityInUse()
 
 Returns the entity the player is currently using, like func_tank mounted turrets or +use prop pickups.
 
-Return: `entity`
+Return: `entity` or `nil`
 
 ## GetEyeTraceSimple
 ```Lua
@@ -252,7 +252,7 @@ Return: `number`
 player:GetModel()
 ```
 
-Gets the model of given entity.
+Gets the playermodel of given player.
 
 Return: `string`
 
@@ -270,9 +270,9 @@ Return: `number`
 player:GetObserverTarget()
 ```
 
-Returns the entity the player is currently observing.
+Returns the player that who is currently observing.
 
-Return: `player`
+Return: `player` or `nil`
 
 ## GetShootPos
 ```Lua
@@ -324,7 +324,7 @@ Return: `number`
 player:GetUserFlags()
 ```
 
-Returns all cso2 user flags of given entity.
+Returns all cso2 user flags of given player.
 
 Return: `number`
 
@@ -541,7 +541,7 @@ Return: `any`
 player:RemoveUserFlags(userflag)
 ```
 
-Removes specified cso2 user flag(s) from the entity.
+Removes specified cso2 user flag(s) from the player.
 
 `userflag: number`
 
