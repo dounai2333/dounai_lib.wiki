@@ -2,6 +2,10 @@
 
 I'm still working on the document, so if something is missing: wait, or just ask me on the Discord!
 
+And, you know what? Most of the function are 1:1 the same name as in GMod wiki! Even the document are copy-paste!
+
+So, check it out, maybe you will find something you needed before I add it: https://wiki.facepunch.com/gmod
+
 # Introduction
 
 After you have done the setup, when goes into the game, you should see this message:
