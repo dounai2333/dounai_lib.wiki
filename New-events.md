@@ -59,6 +59,10 @@ function player_use(userid, entity)
 
 Called when the player presses use on an object.
 
+**WARNING**: If `accept_input` event is disabled, this event will be force disabled!
+
+Can be disabled by a global switch: `dounai_lib.event.player_use.enable = false`
+
 `userid: number`
 
 `entity: number`
