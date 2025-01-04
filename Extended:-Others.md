@@ -125,7 +125,7 @@ table.contains(self, value, ignorefonttext)
 
 Returns true if the table contains the value.
 
-If `ignorefonttext` is `true`, when looking for string table it will ignore string like "<font>" and "</font>".
+If `ignorefonttext` is `true`, when looking for string table it will ignore string like "\<font\>" and "\</font\>".
 
 Return: `true` or `false`
 
