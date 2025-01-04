@@ -28,7 +28,7 @@ end
 
 # Table of contents
 
-Most of extended APIs are needed to use another page to properly format.
+Extended APIs are needed to use another page to properly format.
 1. [CBaseCombatWeapon](https://github.com/dounai2333/dounai_lib/wiki/Extended:-CBaseCombatWeapon)
 2. [CBaseEntity](https://github.com/dounai2333/dounai_lib/wiki/Extended:-CBaseEntity)
 3. [CCSPlayer](https://github.com/dounai2333/dounai_lib/wiki/Extended:-CCSPlayer)
