@@ -48,6 +48,8 @@ dounai_lib.csv.Parse(path, gamemode_string)
 
 Read and parse a `.csv` file, format it properly and save to a table.
 
+**BUG**: If the csv file doesn't have the type line ("int" and "string" or so), or adding ";", "//" to the important line will cause exception!
+
 You can use `IsValid(csv)` to check if the result is a valid csv table. `csv:Length()` will return the length of csv table.
 
 If `gamemode_string` is given, then the priority of file will be:
