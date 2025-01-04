@@ -25,6 +25,10 @@ print(csv["LevelUpMessage"].type) -- Output: "string"
 print(csv["LevelUpMessage"][3]) -- Output: "Congrats, you are now level 3!"
 
 print(csv[csv[3]][4]) -- Output: "100.000000 100.000000 100.000000"
+
+for k, v in ipairs(csv[csv[1]]) do
+    print(v) -- Output: "1", "2", "3", "4"
+end
 ```
 
 Linq version:
