@@ -37,7 +37,7 @@ dounai_lib.feature.GrenadeTrails.color.hegrenade = Color(255, 100, 100)
 dounai_lib.feature.GrenadeTrails.color.flashbang = Color(200, 200, 200)
 dounai_lib.feature.GrenadeTrails.color.smokegrenade = Color(100, 255, 100)
 
--- trail material.
+-- trail material. Recommended to keep default.
 dounai_lib.feature.GrenadeTrails.material = "sprites/laserbeam.vmt"
 
 -- trail width, larger number = thicker.
