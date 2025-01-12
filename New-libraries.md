@@ -36,4 +36,16 @@ Libraries are needed to use another page to properly format.
 3. [ents](https://github.com/dounai2333/dounai_lib/wiki/New-library:-ents)
 4. [player](https://github.com/dounai2333/dounai_lib/wiki/New-library:-player)
 5. [timer](https://github.com/dounai2333/dounai_lib/wiki/New-library:-timer)
-6. [util](https://github.com/dounai2333/dounai_lib/wiki/New-library:-util)
+
+# Util
+
+## SecondToTime
+```Lua
+dounai_lib.util.SecondToTime(sec)
+```
+
+Formats second to a clock time that matches on the scoreboard (900 -> 15:00).
+
+Return: `string`
+
+`sec: number`
