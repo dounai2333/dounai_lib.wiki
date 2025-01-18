@@ -8,22 +8,36 @@ So, check it out, maybe you will find something you needed before I add it: http
 
 # Introduction
 
-After you have done the setup, when goes into the game, you should see this message:
+How to install dounai_lib:
+
+1. [Download latest release](https://github.com/dounai2333/dounai_lib/releases/latest).
+2. Unpack it to your main CSO2 folder (The one with "Bin" and "Data" folder exists).
+3. Open your lua project, add following code to the first line:
+```Lua
+require("dounai-lib")
+```
+
+Once everything is done, when goes into the game, you should see this message in the chatbox:
 
 ![1](https://github.com/user-attachments/assets/3192c6ff-471a-46ca-90a0-63b326d3437e)
 
-That means dounai_lib is successfully loaded and working, if there is nothing, you should check your console, looking for the error message.
+If you see this message, dounai_lib is successfully loaded and working, if there is nothing, you should check your console, looking for the error message.
 
 ## Usage
 
-The usage of dounai_lib is not like other third-party libs, after `require("dounai-lib")`, it will only return `true`.
+The usage of dounai_lib is not like other common Lua libs, you don't have to do `local dounai_lib = require("dounai-lib")`.
 
-Instead, a global `dounai_lib` variable is set, with everything in it, when calling a function from dounai_lib, you should use it like this:
+Instead, a global variable called `dounai_lib` will be set, with everything you needed in it.
+
+When calling a function from dounai_lib, you can simply do this:
 
 ```Lua
 -- Directly use the function.
 local entities = dounai_lib.ents.GetAll()
-local newEntity = dounai_lib.ents.Create("weapon_ak47")
+
+dounai_lib.timer.Simple(1, function()
+    print("Hello World!")
+end
 ```
 
 **OR**
@@ -32,7 +46,11 @@ local newEntity = dounai_lib.ents.Create("weapon_ak47")
 -- Create another variable for easier coding.
 local ents = dounai_lib.ents
 local entities = ents.GetAll()
-local newEntity = ents.Create("weapon_ak47")
+
+local timer = dounai_lib.timer
+timer.Simple(1, function()
+    print("Hello World!")
+end
 ```
 
 # New stuff provided in default
