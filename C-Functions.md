@@ -4,7 +4,7 @@ dounai_lib has it's own C functions, they are meant to deal with the problems th
 
 There are 2 references: `dounai_lib.c` and `dounai_lib.C`. The lowercase `c` are the wrapper of the uppercase `C`, and `C` will directly access C functions.
 
-**Using** `dounai_lib.c` **wrapper is always recommended! It contains extra code with fixes and protection that C can't be done.**
+**Using** `dounai_lib.c` **wrapper is always recommended! It contain extra codes with fixes and protection that C can't be done.**
 
 ## LuaInit
 
@@ -12,7 +12,7 @@ There are 2 references: `dounai_lib.c` and `dounai_lib.C`. The lowercase `c` are
 dounai_lib.c.LuaInit()
 ```
 
-This function is automatic executed, you don't have to do it by yourself.
+_This function is automatic executed, you don't have to do it by yourself._
 
 ## IsInGame
 
@@ -106,7 +106,7 @@ Check if the entity pointer address is a player.
 
 **BUG**: You must always give this function a valid pointer or the game will crashes because invalid pointer.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 Return: `true` or `false`
 
@@ -130,7 +130,9 @@ Return: `entity` or `nil`
 dounai_lib.c.cso2_canister_shoot(caller, damage, radius)
 ```
 
-The advanced version of command `cso2_canister_shoot`, can be used on bots and players with no delay (no network traffic), and fixed 3 issues:
+The advanced version of command `cso2_canister_shoot`, can be used on bots and players with no delay (no network traffic).
+
+The following issues is fixed in our wrapper:
 1. When the airstrike point is too close from the player, the damage will apply instantly.
 2. The airstrike missile can kill your teammate.
 3. The airstrike missile can stuck you for about 0.1 sec, very noticeable when jumping.
@@ -198,7 +200,7 @@ dounai_lib.c.DeleteWString(wstr)
 
 Delete wide string buffer to prevent memory leak.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 `wstr: wchar_t*`
 
@@ -209,7 +211,7 @@ dounai_lib.c.DeleteString(str)
 
 Delete string buffer to prevent memory leak.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 `str: char*`
 
@@ -328,7 +330,7 @@ dounai_lib.c.HandleToIndex(handle)
 
 Convert entity handle to index.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 Return: `number`
 
@@ -350,7 +352,7 @@ dounai_lib.c.OverrideGetListenServerHostIndex(index)
 
 Override the engine function `GetListenServerHost()` index to given value.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 `index: number`
 
@@ -400,7 +402,7 @@ player:IsListenServerHost()
 
 Get the listenserver host's server UserID.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 Return: `number`
 
@@ -423,7 +425,7 @@ entity:GetPointer()
 
 Get the pointer address of entity.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 Return: `number`
 
@@ -436,7 +438,7 @@ dounai_lib.c.GetEntityIndexByPointer(pointer)
 
 Get the entity index by pointer address.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 Return: `number`
 
@@ -452,7 +454,7 @@ player:GetResourcePointer()
 
 Get the player statistics (scoreboard) pointer.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 Return: `number`
 
@@ -463,7 +465,7 @@ dounai_lib.c.GetGameRulesProxyPointer()
 
 Get the game rules proxy pointer.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 Return: `number`
 
@@ -474,7 +476,7 @@ dounai_lib.c.MemWriteString(address, value, ispointer)
 
 Write a string to the memory.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 `address: number`
 
@@ -489,7 +491,7 @@ dounai_lib.c.MemWriteWString(address, value, ispointer)
 
 Write a wide string to the memory.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 `address: number`
 
@@ -504,7 +506,7 @@ dounai_lib.c.UnlockMemProt(address, size)
 
 Unlock the memory protection, make them writable.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 Return: `number`
 
@@ -519,7 +521,7 @@ dounai_lib.c.LockMemProt(address, size, protect)
 
 Lock the memory to given protection.
 
-___This is a internal function, which means in the most time you won't need this.___
+___This is a internal function, which means in the most of time you won't need this.___
 
 `address: number`
 
