@@ -348,7 +348,7 @@ Return: `number`
 dounai_lib.c.OverrideGetListenServerHostIndex(index)
 ```
 
-Override internal function `GetListenServerHost()` entity index.
+Override the engine function `GetListenServerHost()` index to given value.
 
 ___This is a internal function, which means in the most time you won't need this.___
 
