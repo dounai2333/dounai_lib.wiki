@@ -16,7 +16,7 @@ entity:ToCSPlayer()
 tostring(player)
 ```
 
-Format player to a proper string "player [{index}][{nickname}]".
+Format player to a proper string "Player [{index}][{nickname}]".
 
 ## AddAssists
 ```Lua
