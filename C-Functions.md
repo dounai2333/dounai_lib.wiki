@@ -102,11 +102,11 @@ Return: `true` or `false`
 dounai_lib.c.IsPlayerFast(pointer)
 ```
 
-Internal function, used to check if the entity pointer address is a player.
+Check if the entity pointer address is a player.
 
 **BUG**: You must always give this function a valid pointer or the game will crashes because invalid pointer.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 Return: `true` or `false`
 
@@ -196,9 +196,9 @@ Set the key's value.
 dounai_lib.c.DeleteWString(wstr)
 ```
 
-Internal function, used to delete string buffer to prevent memory leak.
+Delete wide string buffer to prevent memory leak.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 `wstr: wchar_t*`
 
@@ -207,9 +207,9 @@ _In the most time you won't need this, we already taking care of._
 dounai_lib.c.DeleteString(str)
 ```
 
-Internal function, used to delete string buffer to prevent memory leak.
+Delete string buffer to prevent memory leak.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 `str: char*`
 
@@ -326,9 +326,9 @@ Return: `number`
 dounai_lib.c.HandleToIndex(handle)
 ```
 
-Internal function, used to convert entity handle to index.
+Convert entity handle to index.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 Return: `number`
 
@@ -348,9 +348,9 @@ Return: `number`
 dounai_lib.c.OverrideGetListenServerHostIndex(index)
 ```
 
-Internal function, used to override internal `GetListenServerHost()` index.
+Override internal function `GetListenServerHost()` entity index.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 `index: number`
 
@@ -398,9 +398,9 @@ dounai_lib.c.GetListenServerHostOid()
 player:IsListenServerHost()
 ```
 
-Internal function, used to get the listenserver host's server UserID.
+Get the listenserver host's server UserID.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 Return: `number`
 
@@ -421,9 +421,9 @@ dounai_lib.c.GetEntityPointer(index)
 entity:GetPointer()
 ```
 
-Internal function, used to get the pointer address of entity.
+Get the pointer address of entity.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 Return: `number`
 
@@ -434,9 +434,9 @@ Return: `number`
 dounai_lib.c.GetEntityIndexByPointer(pointer)
 ```
 
-Internal function, used to get the entity index by pointer address.
+Get the entity index by pointer address.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 Return: `number`
 
@@ -450,9 +450,9 @@ dounai_lib.c.GetPlayerResourcePointer()
 player:GetResourcePointer()
 ```
 
-Internal function, used to get the player statistics (scoreboard) pointer.
+Get the player statistics (scoreboard) pointer.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 Return: `number`
 
@@ -461,9 +461,9 @@ Return: `number`
 dounai_lib.c.GetGameRulesProxyPointer()
 ```
 
-Internal function, used to get the game rules proxy pointer.
+Get the game rules proxy pointer.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 Return: `number`
 
@@ -472,9 +472,9 @@ Return: `number`
 dounai_lib.c.MemWriteString(address, value, ispointer)
 ```
 
-Internal function, used to write string to the memory.
+Write a string to the memory.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 `address: number`
 
@@ -487,9 +487,9 @@ _In the most time you won't need this, we already taking care of._
 dounai_lib.c.MemWriteWString(address, value, ispointer)
 ```
 
-Internal function, used to write wstring to the memory.
+Write a wide string to the memory.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 `address: number`
 
@@ -502,9 +502,9 @@ _In the most time you won't need this, we already taking care of._
 dounai_lib.c.UnlockMemProt(address, size)
 ```
 
-Internal function, used to unlock the memory protection, and write to it.
+Unlock the memory protection, make them writable.
 
-_In the most time you won't need this, we already taking care of._
+___This is a internal function, which means in the most time you won't need this.___
 
 Return: `number`
 
@@ -517,7 +517,9 @@ Return: `number`
 dounai_lib.c.LockMemProt(address, size, protect)
 ```
 
-Internal function, used to lock the memory with projection.
+Lock the memory to given protection.
+
+___This is a internal function, which means in the most time you won't need this.___
 
 `address: number`
 
