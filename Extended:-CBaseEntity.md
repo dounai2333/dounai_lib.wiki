@@ -14,9 +14,9 @@ CreateEntityNoSpawn()
 tostring(entity)
 ```
 
-Format entity to a proper string "entity [{index}][{classname}]".
+Format entity to a proper string "Entity [{index}][{classname}]".
 
-When formating "worldspawn" entity, string "entity" will be replaced with "Worldspawn".
+When formating "worldspawn" entity, string "Entity" will be replaced with "Worldspawn".
 
 ## Activate
 ```Lua
