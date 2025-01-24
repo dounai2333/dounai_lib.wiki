@@ -3,8 +3,8 @@
 Easily manipulate colors.
 
 ```Lua
-local color = Color()
-print(color) -- Output: "0 0 0 255"
+local color = Color(100, 100, 100)
+print(color) -- Output: "100 100 100 255"
 color.r = 255
 color.g = 255
 color.b = 255
