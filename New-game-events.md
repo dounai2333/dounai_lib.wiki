@@ -12,13 +12,20 @@ Called when a map I/O event occurs.
 
 Can be disabled by a global switch: `dounai_lib.event.accept_input.enable = false`
 
-`entindex: number`. Example: Player opened a door, this is the door entity.
+`entindex: number`. Example: When player open a door, this is the door entity.
 
-`activator: number`. Example: Player opened a door, this is the player.
+`activator: number`. Example: When player open a door, this is the player.
 
-`input: string`. The input string. Example: `Use`, `Press`, `Enable`, `Disable`
+`input: string`. Example: `Use`, `Press`, `Enable` and `Disable`
 
-`param: string`. The value, in most cases this is empty. Example: Console command `ent_fire !self AddOutput "origin 0 0 0"`, the `param` will be `origin 0 0 0`, `ent_fire !self IgniteLifetime 3` will be `3`.
+`param: string`. In most cases this is empty.
+
+```
+// Console command
+ent_fire button Press // "input" is "Press", "param" is empty
+ent_fire !self AddOutput "origin 0 0 0" // "input" is "AddOutput", "param" is "origin 0 0 0"
+ent_fire foo IgniteLifetime 3 // "input" is "IgniteLifetime", "param" is "3"
+```
 
 ## cso2_throw_grenade_fixed
 ```Lua
@@ -55,6 +62,7 @@ Can be disabled by a global switch: `dounai_lib.event.entity_created.enable = fa
 ## player_use
 ```Lua
 function player_use(userid, entity)
+end
 ```
 
 Called when the player presses use on an object.
