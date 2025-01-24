@@ -16,13 +16,13 @@ dounai_lib.feature.GrenadeTrails.color.coughsmokegrenade = Color(255, 128, 0)
 
 Mode specified grenades list:
 ```
-coolgrenade_projectile (Zombie Zeta, based on flashbang)
-guidedgrenade_projectile (Hide & Seek, based on hegrenade)
-shocksmokegrenade_projectile (Hide & Seek, based on smokegrenade)
-coughsmokegrenade_projectile (Hide & Seek, based on smokegrenade)
-changesmokegrenade_projectile (Hide & Seek, based on smokegrenade)
-healsmokegrenade_projectile (Hide & Seek, based on smokegrenade)
-ghostsmokegrenade_projectile (Hide & Seek, based on smokegrenade)
+coolgrenade (Zombie Zeta, based on flashbang)
+guidedgrenade (Hide & Seek, based on hegrenade)
+shocksmokegrenade (Hide & Seek, based on smokegrenade)
+coughsmokegrenade (Hide & Seek, based on smokegrenade)
+changesmokegrenade (Hide & Seek, based on smokegrenade)
+healsmokegrenade (Hide & Seek, based on smokegrenade)
+ghostsmokegrenade (Hide & Seek, based on smokegrenade)
 ```
 
 ## Default Settings
