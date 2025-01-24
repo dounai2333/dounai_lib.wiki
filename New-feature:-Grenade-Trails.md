@@ -25,10 +25,8 @@ healsmokegrenade_projectile (Hide & Seek, based on smokegrenade)
 ghostsmokegrenade_projectile (Hide & Seek, based on smokegrenade)
 ```
 
-## Settings
+## Default Settings
 ```Lua
--- These settings below are the default setting!
-
 -- Set to 'false' will disable this feature.
 dounai_lib.feature.GrenadeTrails.enable = true
 
