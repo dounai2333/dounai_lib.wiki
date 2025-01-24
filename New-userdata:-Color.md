@@ -57,3 +57,5 @@ color:ToVector()
 ```
 
 Translates the color into a vector, losing the alpha channel. This will also range the values from `0 - 255` to `0 - 1`.
+
+Return: `vector`
