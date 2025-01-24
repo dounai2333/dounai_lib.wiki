@@ -36,7 +36,7 @@ color:ToColor32(negative)
 
 Converts color to color32 style.
 
-For example, `Color(255, 255, 255, 255)` will be convert to `4294967295 (-1)`, `Color(0, 0, 0, 255)` will be `4278190080 (-16777216)`.
+Example: `Color(255, 255, 255, 255)` will be convert to `4294967295 (-1)`, `Color(0, 0, 0, 255)` will be `4278190080 (-16777216)`.
 
 Return: `number`
 
@@ -47,7 +47,7 @@ Return: `number`
 color:ToFontString()
 ```
 
-Converts color to RGB style, losing the alpha channel. Uses to fit "\<font color=\'{}\'\>".
+Converts color to RGB style (#000000), losing the alpha channel. Uses to fit "\<font color=\'{}\'\>".
 
 Return: `string`
 
