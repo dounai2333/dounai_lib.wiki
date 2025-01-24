@@ -5,8 +5,11 @@ Easily manipulate colors.
 ```Lua
 local color = Color()
 print(color) -- Output: "0 0 0 255"
-color.b, color.a = 128, 0
-print(color) -- Output: "0 0 128 0"
+color.r = 255
+color.g = 255
+color.b = 255
+color.a = 128
+print(color) -- Output: "255 255 255 128"
 ```
 
 ## Color
