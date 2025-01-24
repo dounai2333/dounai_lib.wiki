@@ -13,7 +13,7 @@ dounai_lib.timer.Simple(3, function()
 end)
 ```
 
-Or, you need every entities in the game, however the original `GetEntityList()` is awful.
+Or, you need every entities in the game, however the original `GetEntityList()` is awful and ignoring players.
 
 You can now do this instead:
 ```Lua
@@ -36,16 +36,3 @@ Libraries are needed to use another page to properly format.
 3. [ents](https://github.com/dounai2333/dounai_lib/wiki/New-library:-ents)
 4. [player](https://github.com/dounai2333/dounai_lib/wiki/New-library:-player)
 5. [timer](https://github.com/dounai2333/dounai_lib/wiki/New-library:-timer)
-
-# Util
-
-## SecondToTime
-```Lua
-dounai_lib.util.SecondToTime(sec)
-```
-
-Formats second to a clock time that matches on the scoreboard (900 -> 15:00).
-
-Return: `string`
-
-`sec: number`
