@@ -30,7 +30,7 @@ ghostsmokegrenade (Hide & Seek, based on smokegrenade)
 -- Set to 'false' will disable this feature.
 dounai_lib.feature.GrenadeTrails.enable = true
 
--- Grenade color.
+-- Grenade color. Set to `nil` will disable the trails.
 dounai_lib.feature.GrenadeTrails.color.hegrenade = Color(255, 100, 100)
 dounai_lib.feature.GrenadeTrails.color.flashbang = Color(200, 200, 200)
 dounai_lib.feature.GrenadeTrails.color.smokegrenade = Color(100, 255, 100)
